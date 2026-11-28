@@ -96,8 +96,14 @@ dev-personal-portfolio/
 └── vite.config.js
 ```
 
+## Live Demo
+
+Check out the live portfolio: [ankitabansal-official.github.io](https://ankitabansal-official.github.io/)
+
 ## Contact
 
+- **Portfolio**: [ankitabansal-official.github.io](https://ankitabansal-official.github.io/)
+- **Email**: [ankitabansal648@gmail.com](mailto:ankitabansal648@gmail.com)
 - **GitHub**: [ankitabansal-official](https://github.com/ankitabansal-official)
 - **LinkedIn**: [Ankita Bansal](https://www.linkedin.com/in/ankita-bansal-0b2690448/)
 
